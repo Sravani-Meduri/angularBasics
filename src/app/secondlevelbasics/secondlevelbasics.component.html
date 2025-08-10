@@ -1,0 +1,26 @@
+<p>secondlevelbasics works!</p>
+
+
+<div style = "background-color: brown;">First Div</div>  <!--normla html element-->
+<!--Using ngStyle-->
+<div [ngStyle] = "
+{
+    'background-color': divcolor,
+    'font-size' : divfontsize
+}" (mouseover) = "ChangeColor()"
+(mouseout) = "resetcolor()"
+(click) = "othercolor()"
+>First Division in ngstyle</div>
+{{divText}}
+
+<!--using ngclass-->
+<div [ngClass] = "'para'">Other Division</div>
+<!--TO trigger condition, based on condition-->
+<div [ngClass] = "IsStatus == true?'para' : 'para1'">We used ngclass and also if condition to trigger parabased on condition</div>
+
+{{IsStatus}}
+<button (click) = "changepara()"> Click Me </button>
+
+
+
+

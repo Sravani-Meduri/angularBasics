@@ -1,0 +1,103 @@
+<p>firstlevelbasics works!</p>
+
+<p>first-level-basics works!</p>
+<!--Hello World!!!------------->
+ <!--here this is the name-->
+
+<!--<app-test-comp></app-test-comp>-->
+
+<!--String Interpolation syntax {{}}--> 
+<h3>{{title}}</h3>
+<h3>{{ProjectName}} and {{title1}}</h3>
+{{getCustomerDetails()}};
+
+
+<!--Property Binding syntax []--> 
+<input value = "Rohith">
+<input [value] = "CustomerRole">
+
+<input type = "text">
+<input [type] = "inputType">
+
+<!--<input type = "text" disabled = "true">-->
+<!--<input [type] = "inputType" [disabled ] = "isDisabled">-->
+
+
+<!--Event Binding syntax ()-->
+
+<button (click) = "btnclick()"  (mouseover) = "mouseover()"> Click Me </button>
+
+
+<!--$event-->
+<br>
+<br>
+<!-- <input type = "text"
+(keypress) = "CaptureData($event)"
+placeholder="Event Binding"> -->
+
+<input type = "text"
+(keyup) = "CaptureData($event, 'Hello World')"
+placeholder="Event Binding">
+
+<!--Applying both property binding and event binding together-->
+<input type = "text"
+(keyup) = "CaptureData($event, 'hellow World')"  
+[placeholder] = "testvalue">   <!--Property binding-->
+
+
+<!--Just applying property binding-->
+<!-- <input type = "text" [value] = "sName"/>
+
+
+<input type ="checkbox" [checked] = "IsChecked" >
+<select (change) = "drpChange()">
+  <option [selected] = "selectedValue == 1" value = "1">Sravani</option>
+  <option [selected] = "selectedValue == 2" value = "2">Meduri</option>
+  <option [selected] = "selectedValue == 3" value = "3">Lakshmi</option>
+</select> -->
+
+
+<!--Above process is becoming problem because there is one name for one event and one name for another event. Inorder to overcome that, we have ngmodel in angular which can handel any kind of event-->
+
+<input type = "text" [ngModel] = "sName" (ngModelChange) = "modelChange($event)">   <!--Inplace of [value], we can put [ngmodel]-->
+
+<!--ngModelChange is for triggering the exact action we performed i.e. there sName is text box, so without giving the type as keyboard event in the output console window, it directly gives the textbox value-->
+
+<input type ="checkbox" [ngModel] = "IsChecked" (ngModelChange) = "modelChange($event)">
+<!-- <select (change) = "drpChange()">
+  <option [selected] = "selectedValue == 1" value = "1">Sravani</option>
+  <option [selected] = "selectedValue == 2" value = "2">Meduri</option>
+  <option [selected] = "selectedValue == 3" value = "3">Lakshmi</option>
+</select> -->
+
+<!--we should apply ngmodel to selected as below: -->
+<select (change) = "drpChange()" [ngModel] = "selectedValue" (ngModelChange) = "modelChange($event)">
+  <option value = "1">Sravani</option>
+  <option value = "2">Meduri</option>
+  <option  value = "3">Lakshmi</option>
+</select>
+
+
+<!--Two way data binding  here [(ngModel)] = [ngmModel]+(ngModelChange)-->   
+<br>
+<br>
+
+<input type ="text" [(ngModel)] = "xyz">   <!--property binding-->
+<br>
+<br>
+
+Value is: <span>{{xyz}}</span>  <!--string interpolation-->
+<br>
+<br>
+
+<textarea [value] = "xyz"></textarea>   <!--in place of value, we can type [ngModel] as well considerign the concept of [ngModel]-->
+
+
+
+
+
+
+
+
+
+
