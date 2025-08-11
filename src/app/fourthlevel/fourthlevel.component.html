@@ -1,0 +1,31 @@
+<!-- <p>fourthlevel works!</p> -->
+
+<input type = "text" placeholder = "FirstName" #firstname />
+
+<button (click) = "btnclick()"> Click Me
+</button>
+<p #sometxt>Hello World</p>
+
+<ng-content select ="[password]"></ng-content>
+
+<div *ngFor = "let i of numbers" style = "background-color: red">
+{{i}}
+</div>
+
+
+<!--No Dom created, no styles will apply-->
+<ng-container *ngFor = "let i of numbers" style = "background-color: brown">{{i}}</ng-container>
+<ng-container #refcontainer></ng-container>
+<ng-template #sampletxt let myName1 = "myname">
+    <!--<span>Hello World!!!</span>-->
+    <input type = "text" placeholder="first name" [value] = "myName1">
+
+</ng-template>
+
+
+<button (click) = "btnclick1()">Click Me 
+
+</button>
+
+
+

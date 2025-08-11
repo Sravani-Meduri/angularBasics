@@ -6,6 +6,8 @@ import { AppComponent } from './app.component';
 import {TestCompComponent} from './test-comp/test-comp.component';
 import { FirstlevelbasicsComponent } from './firstlevelbasics/firstlevelbasics.component';
 import { SecondlevelbasicsComponent } from './secondlevelbasics/secondlevelbasics.component';
+import { ThirdlevelComponent } from './thirdlevel/thirdlevel.component';
+import { FourthlevelComponent } from './fourthlevel/fourthlevel.component';
 
 
 
@@ -15,6 +17,8 @@ import { SecondlevelbasicsComponent } from './secondlevelbasics/secondlevelbasic
     TestCompComponent,
     FirstlevelbasicsComponent,
     SecondlevelbasicsComponent,
+    ThirdlevelComponent,
+    FourthlevelComponent,
     
     
 
